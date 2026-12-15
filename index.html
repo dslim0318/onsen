@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>새해 연휴 온천 숙소</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="2027년 1월 1일~3일 연휴에 방이 남아 있는 국내 온천·스파·사우나 숙소 21곳을 사진과 함께 모은 목록. 날짜별 남은 방과 가격, 운전 시간, 스파 시설을 카드로 보고 날짜로 걸러 볼 수 있다. 여행 숙소 비교표, 호텔 갤러리.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14201f,#e9efee);--mute:light-dark(#5b6b69,#9fb0ad);--deep:#0e4d4f;--deep2:light-dark(#e7f0ef,#13292a);--acc:#ff6a3d;--line:light-dark(#dde5e3,#24393a);--card:light-dark(#fff,#111c1d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--deep);color:#f2f7f6}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:center;padding-block:36px}
+.hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.08;margin:0 0 14px;font-weight:800}
+.hero p{margin:0 0 10px;max-width:34em;color:#cfe2df}
+.hero img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+.keys{display:flex;flex-wrap:wrap;gap:22px;margin-top:20px}
+.keys div b{display:block;font-size:32px;line-height:1;color:#fff}.keys div span{font-size:13px;color:#b5cfcb}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:8px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;align-items:center}
+nav button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+nav button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+nav .cnt{margin-left:auto;color:var(--mute);font-size:14px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h2{font-size:26px;margin:34px 0 14px;line-height:1.2}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.gal{position:relative}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip img{flex:0 0 100%;width:100%;aspect-ratio:3/2;object-fit:cover;scroll-snap-align:start;display:block}
+.gal button{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:22px;cursor:pointer}
+.gal .pv{left:8px}.gal .nx{right:8px}
+.gal .n{position:absolute;right:10px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;padding:1px 8px;border-radius:10px}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.card h3{margin:0;font-size:20px;line-height:1.25}
+.sc{font-weight:800;color:var(--deep);white-space:nowrap}:root[data-theme=dark] .sc{color:#7fd0c8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sc{color:#7fd0c8}}
+.sub{color:var(--mute);font-size:14px;margin-top:-6px}
+.spa{margin:0}
+.note{margin:0;font-size:14px;color:var(--acc);font-weight:600}
+.dates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:auto}
+.dates div{border-radius:8px;padding:7px 8px;background:var(--deep2);font-size:13px;line-height:1.35}
+.dates div b{display:block;font-size:15px}
+.dates .no{background:transparent;border:1px dashed var(--line);color:var(--mute)}
+.dates .hit{outline:2px solid var(--acc)}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;background:var(--deep);color:#fff;text-decoration:none;font-weight:600}
+.miss{background:var(--deep2);margin-top:40px;padding:6px 0 30px}
+.miss ul{margin:0;padding-left:20px}.miss li{margin:6px 0}
+.small{font-size:13px;color:var(--mute)}
+footer{padding:24px 0 40px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);padding-block:24px}.hero img{order:-1;aspect-ratio:16/9}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head><body>
+<header><div class="wrap hero">
+<div><h1>1월 1~3일, 지금 방이 남은 온천·스파 숙소 21곳</h1>
+<p>2명, 1실 기준으로 Booking.com과 네이버 호텔에서 날짜별 남은 방을 확인했어요. 모두 숙소 안이나 바로 옆에 온천, 사우나, 스파가 있어요.</p>
+<p class="small" style="color:#a9c7c2">2026년 12월 15일 조회 기준 · 가격은 세금 포함 총액이고, 일부는 세금이 따로 붙어요 · 운전 시간은 서울 출발 기준 대략값이에요</p>
+<div class="keys"><div><b>21곳</b><span>방 남은 숙소</span></div><div><b>6만 원</b><span>가장 싼 1박 (수안보)</span></div><div><b>1시간</b><span>가장 짧은 운전 (인천)</span></div></div></div>
+<img src="img/greenyard_1.jpg" alt="오색 그린야드 호텔 노천탕">
+</div></header>
+<nav><div class="wrap" id="flt">
+<button data-k="all" aria-pressed="true">전체</button>
+<button data-k="01-01_01-03" aria-pressed="false">1.1~1.3 2박</button>
+<button data-k="01-01_01-02" aria-pressed="false">1.1~1.2 1박</button>
+<button data-k="01-02_01-03" aria-pressed="false">1.2~1.3 1박</button>
+<span class="cnt" id="cnt"></span></div></nav>
+<main class="wrap" id="list"></main>
+<section class="miss"><div class="wrap">
+<h2>처음 추천한 곳은요</h2>
+<ul>
+<li><b>스플라스 리솜, 파라다이스시티</b>: 네이버 호텔에서 1월 2일~3일 1박이 남은 걸 확인해서 위 목록에 넣었어요. 1일 밤은 두 곳 모두 마감이에요.</li>
+<li><b>설악 한화리조트 쏘라노</b>: 2박은 마감이고, 1박씩은 가능해요.</li>
+<li><b>이천 미란다호텔</b>: 네이버 호텔에서 1~3일 모두 마감이에요.</li>
+<li><b>아산 파라다이스 스파 도고</b>: 스파만 있고 숙소는 따로 없어요. 같은 도고온천 지역의 <b>더위트 도고</b>를 넣었어요.</li>
+<li><b>이천 테르메덴</b>: 네이버 호텔에도 숙소가 나오지 않아요. 당일로 스파만 다녀오는 방법을 생각해 보세요(이천은 서울에서 약 1시간).</li>
+<li><b>그 밖에 조회했지만 1~3일 모두 마감</b>: 하이원 그랜드호텔, 파크로쉬 리조트앤웰니스, 포레스트 리솜, 아일랜드 리솜, 수안보 파크호텔, 수안보 상록호텔.</li>
+</ul>
+<p class="small">남은 방과 가격은 계속 바뀌어요. 마음에 드는 곳이 있으면 예약 버튼으로 바로 확인하세요.</p>
+</div></section>
+<footer class="wrap small">사진 출처: 각 숙소의 Booking.com, 네이버 호텔 페이지</footer>
+<script>
+{
+const R=[{"id": "greenyard", "region": "속초·양양", "name": "오색 그린야드 호텔", "drive": "약 2시간 30분", "spa": "남설악 오색계곡 안에 있어요. 천연 온천, 사우나, 노천탕이 있어요.", "note": "1월 2일~3일 1박만 남았어요.", "score": "7.5", "rev": "99", "p": {"01-02_01-03": "162,415"}, "imgs": ["img/greenyard_0.jpg", "img/greenyard_1.jpg", "img/greenyard_2.jpg", "img/greenyard_3.jpg", "img/greenyard_4.jpg"], "url": "https://www.booking.com/hotel/kr/osaek-greenyard.ko.html", "src": "Booking.com"}, {"id": "mammoth", "region": "속초·양양", "name": "설악 온천 맘모스 리조텔", "drive": "약 2시간 30분", "spa": "이름 그대로 온천 리조텔이에요. 온천 사우나가 있고, 속초 쪽에서 가장 저렴해요.", "note": "", "score": "7.3", "rev": "123", "p": {"01-01_01-02": "108,000", "01-02_01-03": "90,000", "01-01_01-03": "198,000"}, "imgs": ["img/mammoth_2.jpg", "img/mammoth_3.jpg", "img/mammoth_4.jpg", "img/mammoth_0.jpg", "img/mammoth_1.jpg"], "url": "https://www.booking.com/hotel/kr/mammoseurijotel.ko.html", "src": "Booking.com"}, {"id": "maremons", "region": "속초·양양", "name": "호텔 마레몬스", "drive": "약 2시간 30분", "spa": "사우나와 바다가 보이는 실내 수영장이 있어요. 속초해수욕장까지 차로 7분.", "note": "", "score": "8.4", "rev": "165", "p": {"01-01_01-02": "207,940", "01-02_01-03": "240,616", "01-01_01-03": "448,556"}, "imgs": ["img/maremons_0.jpg", "img/maremons_1.jpg", "img/maremons_2.jpg", "img/maremons_3.jpg", "img/maremons_4.jpg"], "url": "https://www.booking.com/hotel/kr/maremons.ko.html", "src": "Booking.com"}, {"id": "sorano", "region": "속초·양양", "name": "설악 한화리조트 쏘라노", "drive": "약 2시간 30분", "spa": "설악 워터피아(온천 노천탕·워터파크) 바로 옆이에요. 워터피아 입장권은 숙박과 따로 살 수 있어요.", "note": "2박은 마감이라 1박씩만 가능해요. 처음 추천한 곳이에요.", "score": "6.5", "rev": "116", "p": {"01-01_01-02": "326,000", "01-02_01-03": "326,000"}, "imgs": ["img/sorano_0.jpg", "img/sorano_1.jpg", "img/sorano_2.jpg", "img/sorano_3.jpg", "img/sorano_4.jpg"], "url": "https://www.booking.com/hotel/kr/hanwha-resort-seorak-sorano.ko.html", "src": "Booking.com"}, {"id": "casia", "region": "속초·양양", "name": "카시아 속초", "drive": "약 2시간 30분", "spa": "스파·웰니스 센터와 수영장 3곳이 있어요. 대포항 앞이라 바다 전망이에요.", "note": "비싼 편이에요.", "score": "8.2", "rev": "244", "p": {"01-01_01-02": "484,000", "01-02_01-03": "396,000", "01-01_01-03": "935,000"}, "imgs": ["img/casia_0.jpg", "img/casia_1.jpg", "img/casia_2.jpg", "img/casia_3.jpg", "img/casia_4.jpg"], "url": "https://www.booking.com/hotel/kr/kasia-sogco.ko.html", "src": "Booking.com"}, {"id": "solbeach", "region": "속초·양양", "name": "쏠비치 양양", "drive": "약 2시간 20분", "spa": "바다가 보이는 해수 사우나와 아쿠아월드가 있어요.", "note": "1월 2일~3일 1박만 남았어요.", "score": "", "scoreTxt": "네이버 4.2 / 5", "rev": "", "p": {"01-02_01-03": "334,097"}, "url": "https://hotels.naver.com/accommodation/search/detail/domestic/12276263/rates?dAdultCnt=2&dCheckIn=2027-01-02&dCheckOut=2027-01-03", "src": "네이버 호텔", "imgs": ["img/solbeach_0.jpg", "img/solbeach_1.jpg", "img/solbeach_2.jpg", "img/solbeach_3.jpg", "img/solbeach_4.jpg"]}, {"id": "skybay", "region": "강릉", "name": "스카이베이호텔 경포", "drive": "약 2시간 40분", "spa": "20층 인피니티풀(온수)에서 경포호와 바다가 한눈에 보여요.", "note": "", "score": "", "scoreTxt": "네이버 4.4 / 5", "rev": "", "p": {"01-01_01-03": "644,440", "01-01_01-02": "358,340", "01-02_01-03": "264,616"}, "url": "https://hotels.naver.com/accommodation/search/detail/domestic/1200727361/rates?dAdultCnt=2&dCheckIn=2027-01-01&dCheckOut=2027-01-03", "src": "네이버 호텔", "imgs": ["img/skybay_0.jpg", "img/skybay_1.jpg", "img/skybay_2.jpg", "img/skybay_3.jpg", "img/skybay_4.jpg"]}, {"id": "seamarq", "region": "강릉", "name": "씨마크호텔", "drive": "약 2시간 40분", "spa": "경포 바다 앞 5성급 호텔이에요. 남은 방은 수영장·사우나 이용이 포함된 상품이에요.", "note": "1박 약 78만 원부터예요.", "score": "", "scoreTxt": "네이버 4.8 / 5", "rev": "", "p": {"01-01_01-03": "1,574,000", "01-01_01-02": "784,900", "01-02_01-03": "789,100"}, "url": "https://hotels.naver.com/accommodation/search/detail/domestic/36534206/rates?dAdultCnt=2&dCheckIn=2027-01-01&dCheckOut=2027-01-03", "src": "네이버 호텔", "imgs": ["img/seamarq_0.jpg", "img/seamarq_1.jpg", "img/seamarq_2.jpg", "img/seamarq_3.jpg", "img/seamarq_4.jpg"]}, {"id": "vivaldi", "region": "홍천·평창", "name": "소노벨 비발디파크", "drive": "약 1시간 30분", "spa": "오션월드 워터파크(실내외 온수풀·스파)가 붙어 있어요.", "note": "1월 2일~3일 1박만 남았어요.", "score": "", "scoreTxt": "네이버 4.5 / 5", "rev": "", "p": {"01-02_01-03": "367,717"}, "url": "https://hotels.naver.com/accommodation/search/detail/domestic/13139708/rates?dAdultCnt=2&dCheckIn=2027-01-02&dCheckOut=2027-01-03", "src": "네이버 호텔", "imgs": ["img/vivaldi_0.jpg", "img/vivaldi_1.jpg", "img/vivaldi_2.jpg", "img/vivaldi_3.jpg", "img/vivaldi_4.jpg"]}, {"id": "phoenix", "region": "홍천·평창", "name": "휘닉스 파크 (평창)", "drive": "약 2시간", "spa": "블루캐니언 워터파크와 스파가 있고, 스키도 탈 수 있어요.", "note": "1월 2일~3일 1박만 남았어요.", "score": "", "scoreTxt": "네이버 3.9 / 5", "rev": "", "p": {"01-02_01-03": "368,507"}, "url": "https://hotels.naver.com/accommodation/search/detail/domestic/11727758/rates?dAdultCnt=2&dCheckIn=2027-01-02&dCheckOut=2027-01-03", "src": "네이버 호텔", "imgs": ["img/phoenix_0.jpg", "img/phoenix_1.jpg", "img/phoenix_2.jpg", "img/phoenix_3.jpg", "img/phoenix_4.jpg"]}, {"id": "saipan", "region": "충주·제천·단양", "name": "수안보 사이판온천호텔", "drive": "약 2시간", "spa": "모든 객실에 천연 온천수가 나와요. 길 건너 낙천탕 할인권도 줘요.", "note": "가장 저렴해요.", "score": "7.3", "rev": "130", "p": {"01-01_01-02": "60,000", "01-02_01-03": "60,000", "01-01_01-03": "114,000"}, "imgs": ["img/saipan_0.jpg", "img/saipan_1.jpg", "img/saipan_2.jpg", "img/saipan_3.jpg", "img/saipan_4.jpg"], "url": "https://www.booking.com/hotel/kr/suanbo-saipan-hot-spring-hotel.ko.html", "src": "Booking.com"}, {"id": "mungang", "region": "충주·제천·단양", "name": "문강유황온천호텔", "drive": "약 1시간 40분", "spa": "유황온천 대욕장, 사우나, 마사지가 있어요. 충주 외곽이라 조용해요.", "note": "후기가 9건뿐이에요.", "score": "7.8", "rev": "9", "p": {"01-01_01-02": "136,620", "01-02_01-03": "136,620", "01-01_01-03": "273,240"}, "imgs": ["img/mungang_0.jpg", "img/mungang_2.jpg", "img/mungang_3.jpg", "img/mungang_4.jpg"], "url": "https://www.booking.com/hotel/kr/mungang-hot-springs.ko.html", "src": "Booking.com"}, {"id": "cheongpung", "region": "충주·제천·단양", "name": "청풍리조트", "drive": "약 2시간", "spa": "청풍호 바로 앞에 있는 4성급 리조트예요. 사우나와 수영장 2곳이 있어요.", "note": "", "score": "8.3", "rev": "199", "p": {"01-01_01-02": "183,289", "01-02_01-03": "145,322", "01-01_01-03": "381,510"}, "imgs": ["img/cheongpung_0.jpg", "img/cheongpung_1.jpg", "img/cheongpung_2.jpg", "img/cheongpung_3.jpg", "img/cheongpung_4.jpg"], "url": "https://www.booking.com/hotel/kr/cheongpung-resort.ko.html", "src": "Booking.com"}, {"id": "theshine", "region": "충주·제천·단양", "name": "제천 더샤인 청풍", "drive": "약 2시간", "spa": "객실에 전용 온수 욕조가 있고, 호수가 보이는 실내 수영장도 있어요.", "note": "1박 약 92만 원이고 후기가 4건뿐이에요.", "score": "9.5", "rev": "4", "p": {"01-01_01-02": "918,750", "01-02_01-03": "918,750", "01-01_01-03": "1,837,500"}, "imgs": ["img/theshine_0.jpg", "img/theshine_2.jpg", "img/theshine_3.jpg", "img/theshine_4.jpg"], "url": "https://www.booking.com/hotel/kr/jecheon-the-shine-cheongpung.ko.html", "src": "Booking.com"}, {"id": "danyang", "region": "충주·제천·단양", "name": "소노벨 단양", "drive": "약 2시간 20분", "spa": "실내 워터파크 아쿠아월드와 사우나가 있어요. 남한강 전망이에요.", "note": "", "score": "", "scoreTxt": "네이버 4.3 / 5", "rev": "", "p": {"01-01_01-03": "612,950", "01-01_01-02": "275,507", "01-02_01-03": "258,887"}, "url": "https://hotels.naver.com/accommodation/search/detail/domestic/11583183/rates?dAdultCnt=2&dCheckIn=2027-01-01&dCheckOut=2027-01-03", "src": "네이버 호텔", "imgs": ["img/danyang_0.jpg", "img/danyang_1.jpg", "img/danyang_2.jpg", "img/danyang_3.jpg", "img/danyang_4.jpg"]}, {"id": "resom", "region": "충남", "name": "스플라스 리솜 (구 리솜 스파캐슬)", "drive": "약 1시간 40분", "spa": "덕산 온천수로 채운 실내외 온천 워터파크와 스파가 리조트에 붙어 있어요.", "note": "1월 2일~3일 1박만 남았어요. 처음 추천한 곳이에요.", "score": "", "scoreTxt": "네이버 4.5 / 5", "rev": "", "p": {"01-02_01-03": "345,000"}, "url": "https://hotels.naver.com/accommodation/search/detail/domestic/834568024/rates?dAdultCnt=2&dCheckIn=2027-01-02&dCheckOut=2027-01-03", "src": "네이버 호텔", "imgs": ["img/resom_0.jpg", "img/resom_1.jpg", "img/resom_2.jpg", "img/resom_3.jpg", "img/resom_4.jpg"]}, {"id": "onyeon", "region": "충남", "name": "온연 프라이빗 빌라 (덕산)", "drive": "약 1시간 40분", "spa": "덕산온천단지 안에 있는 독채 빌라예요. 빌라마다 전용 야외 온수풀이 있어요. 스플라스 리솜(구 리솜 스파캐슬) 근처예요.", "note": "1박 약 62만 원이고 후기가 2건뿐이에요.", "score": "10", "rev": "2", "p": {"01-01_01-02": "618,000", "01-02_01-03": "618,000", "01-01_01-03": "1,236,000"}, "imgs": ["img/onyeon_0.jpg", "img/onyeon_3.jpg", "img/onyeon_4.jpg"], "url": "https://www.booking.com/hotel/kr/onyun-private-villas-n-spa.ko.html", "src": "Booking.com"}, {"id": "sonobelle", "region": "충남", "name": "소노벨 천안", "drive": "약 1시간 20분", "spa": "실내 수영장과 스파 시설이 있어요. 운전이 가장 짧아요.", "note": "1월 2일~3일 1박만 남았어요.", "score": "7.5", "rev": "86", "p": {"01-02_01-03": "358,000"}, "imgs": ["img/sonobelle_0.jpg", "img/sonobelle_1.jpg", "img/sonobelle_2.jpg", "img/sonobelle_3.jpg", "img/sonobelle_4.jpg"], "url": "https://www.booking.com/hotel/kr/i2i-eeae-i-degi.ko.html", "src": "Booking.com"}, {"id": "dogo", "region": "충남", "name": "더위트 도고 (도고온천)", "drive": "약 1시간 30분", "spa": "객실에서 온천수를 쓸 수 있는 콘도형 호텔이에요. 파라다이스 스파 도고가 있는 도고온천 지역이에요.", "note": "평점이 낮은 편이에요(네이버 3.8/5).", "score": "", "scoreTxt": "네이버 3.8 / 5", "rev": "", "p": {"01-01_01-03": "162,246", "01-01_01-02": "81,046", "01-02_01-03": "81,072"}, "url": "https://hotels.naver.com/accommodation/search/detail/domestic/1902166275/rates?dAdultCnt=2&dCheckIn=2027-01-02&dCheckOut=2027-01-03", "src": "네이버 호텔", "imgs": ["img/dogo_0.jpg", "img/dogo_1.jpg", "img/dogo_2.jpg", "img/dogo_3.jpg", "img/dogo_4.jpg"]}, {"id": "onyang", "region": "충남", "name": "온양관광호텔", "drive": "약 1시간 30분", "spa": "오래된 온천 호텔이에요. 온천 대욕장과 노천탕이 있고, 온양온천역에서 걸어서 5분이에요.", "note": "평점이 낮은 편이에요(네이버 3.2/5).", "score": "", "scoreTxt": "네이버 3.2 / 5", "rev": "", "p": {"01-01_01-03": "269,745", "01-01_01-02": "122,804", "01-02_01-03": "111,055"}, "url": "https://hotels.naver.com/accommodation/search/detail/domestic/11795697/rates?dAdultCnt=2&dCheckIn=2027-01-01&dCheckOut=2027-01-03", "src": "네이버 호텔", "imgs": ["img/onyang_0.jpg", "img/onyang_1.jpg", "img/onyang_2.jpg", "img/onyang_3.jpg", "img/onyang_4.jpg"]}, {"id": "pcity", "region": "인천", "name": "파라다이스시티", "drive": "약 1시간", "spa": "찜질 스파 씨메르와 사계절 온수풀이 있어요. 남은 방은 씨메르 이용이 포함된 상품이에요.", "note": "1월 2일~3일 1박만 남았고, 1박 99만 원이에요. 처음 추천한 곳이에요.", "score": "", "scoreTxt": "네이버 4.8 / 5", "rev": "", "p": {"01-02_01-03": "990,000"}, "url": "https://hotels.naver.com/accommodation/search/detail/domestic/304210835/rates?dAdultCnt=2&dCheckIn=2027-01-02&dCheckOut=2027-01-03", "src": "네이버 호텔", "imgs": ["img/pcity_0.jpg", "img/pcity_1.jpg", "img/pcity_2.jpg", "img/pcity_3.jpg", "img/pcity_4.jpg"]}];
+const D=[["01-01_01-03","1.1~1.3 2박"],["01-01_01-02","1.1~1.2"],["01-02_01-03","1.2~1.3"]];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let cur='all';
+const card=(h,k)=>`<article class="card"><div class="gal"><div class="strip">${h.imgs.map((s,i)=>`<img loading="lazy" src="${esc(s)}" alt="${esc(h.name)} 사진 ${i+1}">`).join('')}</div>
+<button class="pv" aria-label="이전 사진">‹</button><button class="nx" aria-label="다음 사진">›</button><span class="n">1 / ${h.imgs.length}</span></div>
+<div class="body"><div class="top"><h3>${esc(h.name)}</h3><span class="sc">${h.scoreTxt?esc(h.scoreTxt):h.score?esc(h.score)+' / 10':'후기 없음'}</span></div>
+<div class="sub">${esc(h.region)} · 운전 ${esc(h.drive)}${h.rev?` · 후기 ${esc(h.rev)}건`:''}</div>
+<p class="spa">${esc(h.spa)}</p>${h.note?`<p class="note">${esc(h.note)}</p>`:''}
+<div class="dates">${D.map(([d,l])=>h.p[d]?`<div class="${d===k?'hit':''}">${l}<b>${esc(h.p[d])}원</b></div>`:`<div class="no">${l}<b>마감</b></div>`).join('')}</div>
+<a class="go" href="${h.src==='Booking.com'?esc(h.url)+'?checkin=2027-01-01&checkout=2027-01-02&group_adults=2&no_rooms=1':esc(h.url)}">${esc(h.src)}에서 보기</a></div></article>`;
+function draw(){
+  const rs=R.filter(h=>cur==='all'||h.p[cur]);
+  const groups=[...new Set(rs.map(h=>h.region))];
+  document.getElementById('list').innerHTML=groups.map(g=>`<h2>${esc(g)}</h2><div class="grid">${rs.filter(h=>h.region===g).map(h=>card(h,cur)).join('')}</div>`).join('');
+  document.getElementById('cnt').textContent=rs.length+'곳';
+  for(const gal of document.querySelectorAll('.gal')){
+    const st=gal.querySelector('.strip'),n=gal.querySelector('.n'),tot=st.children.length;
+    const go=dir=>st.scrollTo({left:st.scrollLeft+dir*st.clientWidth,behavior:'smooth'});
+    gal.querySelector('.pv').onclick=()=>go(-1);gal.querySelector('.nx').onclick=()=>go(1);
+    st.onscroll=()=>{n.textContent=(Math.round(st.scrollLeft/st.clientWidth)+1)+' / '+tot};
+    st.tabIndex=0;st.onkeydown=e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)};
+  }
+}
+for(const b of document.querySelectorAll('#flt button'))b.onclick=()=>{cur=b.dataset.k;for(const x of document.querySelectorAll('#flt button'))x.setAttribute('aria-pressed',x===b);draw()};
+draw();
+}
+</script></body></html>
